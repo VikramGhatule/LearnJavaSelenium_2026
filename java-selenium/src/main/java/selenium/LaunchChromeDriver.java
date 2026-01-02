@@ -23,8 +23,7 @@ public class LaunchChromeDriver {
 		driver.findElement(By.xpath("//input[@name='password']")).sendKeys("admin123");
 		
 		driver.findElement(By.xpath("//button[@type='submit']")).click();		
-//		search.sendKeys(Keys.ENTER);
-		Thread.sleep(5000);
+		Thread.sleep(6000);
 		driver.quit();
 		
 	}
